@@ -1,0 +1,45 @@
+schema_version: 1
+requester: sbrus89
+pull_request: 737
+pr_head: d10f3553058eabb3428995dc06f36660b49e841b
+base_branch: develop
+base_head: bfdf757e8d372f29e964715841d0d3806e55b914
+test_commit: 122e03cf0f4c3bdae43d65cb1006a3e79e06d044
+baseline:
+  commit: bfdf757e8d372f29e964715841d0d3806e55b914
+  source: develop
+  reason: '#714 changed omega_pr results (https://github.com/E3SM-Project/Omega/pull/714#issuecomment-7015096244)
+    and has merged into develop since the commit Polaris pins'
+  polaris_commit: 6c69119fabc4103feddda543b18e8a40caa9d150
+polaris_commit: 6c69119fabc4103feddda543b18e8a40caa9d150
+extra_merges: []
+rows:
+- machine: aurora
+  compiler: intel
+  mpi: mpich
+  template: aurora, intel, mpich
+- machine: aurora
+  compiler: intelgpu
+  mpi: mpich
+  template: aurora, intelgpu, mpich
+- machine: chrysalis
+  compiler: intel
+  mpi: openmpi
+  template: chrysalis, intel, openmpi
+- machine: frontier
+  compiler: craygnu
+  mpi: mpich
+  template: frontier, craygnu, mpich
+- machine: frontier
+  compiler: craygnu-mphipcc
+  mpi: mpich
+  template: frontier, craygnu-mphipcc, mpich
+- machine: pm-cpu
+  compiler: gnu
+  mpi: mpich
+  template: pm-cpu, gnu, mpich
+- machine: pm-gpu
+  compiler: gnugpu
+  mpi: mpich
+  template: pm-gpu, gnugpu, mpich
+notes:
