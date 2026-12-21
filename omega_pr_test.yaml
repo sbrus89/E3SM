@@ -1,0 +1,20 @@
+schema_version: 1
+requester: sbrus89
+pull_request: 781
+pr_head: d775867e5704cf8a0adf7e0f3787ea537bee7ad0
+base_branch: develop
+base_head: 2d6d43d0d03db9692d7faebab72c40e7b3c2759e
+test_commit: 8a19cd774299e012f1dbdbcda15a99ee1ac62682
+baseline:
+  commit: eb7d8b4db054cfe32620cab5b7685ea08634612d
+  source: polaris-submodule
+  reason:
+  polaris_commit: a28258727bdfa9628abc7b467f7c20b5ebd9e02b
+polaris_commit: a28258727bdfa9628abc7b467f7c20b5ebd9e02b
+extra_merges: []
+rows:
+- machine: chrysalis
+  compiler: intel
+  mpi: openmpi
+  template: chrysalis, intel, openmpi
+notes:
